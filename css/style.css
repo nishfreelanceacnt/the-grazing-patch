@@ -293,6 +293,9 @@ section { padding: 4.5rem 0; }
 .steps h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
 .steps p { color: var(--ink-soft); font-size: 0.95rem; margin: 0; }
 
+/* Step cards stay white even inside a dark band, so keep their titles dark */
+.band .steps h3 { color: var(--green-dark); }
+
 /* ---------- Band (colored section) ---------- */
 .band {
   background: var(--green-dark);
