@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member Login — The Grazing Patch</title>
+  <meta name="description" content="Log in to The Grazing Patch Story Library — snack-along story videos for subscribers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">🌱</span>
+        <span class="logo-text">The Grazing Patch<small>Snack · Story · Play</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events &amp; Fundraisers</a></li>
+        <li><a href="subscribe.html">Subscription Boxes</a></li>
+        <li><a href="members.html" class="btn btn-secondary active">Member Login</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============ LOGIN VIEW ============ -->
+  <div id="login-view">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Members</span>
+        <h1>Welcome back, grazer</h1>
+        <p class="lead">Log in to open the Story Library and snack along.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="form-card">
+          <div class="form-error" id="login-error">Hmm, that didn't work. Check your email and password and try again.</div>
+          <form id="login-form">
+            <div class="form-group">
+              <label for="login-email">Email</label>
+              <input type="email" id="login-email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" required placeholder="••••••••" />
+            </div>
+            <button type="submit" class="btn btn-secondary" style="width:100%">Log In</button>
+            <p class="form-note">
+              Not a member yet? <a href="subscribe.html">Join with a subscription box</a>.<br />
+              <em>Demo site: use any email with the password <strong>grazer</strong>.</em>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ MEMBER VIEW (Story Library) ============ -->
+  <div id="member-view" class="hidden">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Story Library</span>
+        <h1>Pick tonight's adventure</h1>
+        <p class="lead">Grab your snack box, press play, and build the story bite by bite.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="member-bar">
+          <div>🌱 Logged in as <strong id="member-email"></strong></div>
+          <button onclick="gpLogout()">Log Out</button>
+        </div>
+
+        <div class="story-grid">
+
+          <div class="story-card">
+            <div class="story-thumb">🥕🏔️<span class="play">▶️</span></div>
+            <div class="story-body">
+              <div class="story-meta">Episode 1 · 8 min · Ages 3–8</div>
+              <h3>The Brave Little Carrot</h3>
+              <p>A plucky carrot crosses the Hummus Hills to rescue the Cracker Kingdom. Pairs with the Veggie Voyager kit.</p>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="story-thumb">🧀🏰<span class="play">▶️</span></div>
+            <div class="story-body">
+              <div class="story-meta">Episode 2 · 10 min · Ages 3–8</div>
+              <h3>The Great Cheese Castle</h3>
+              <p>Build a castle of cheese cubes and cracker drawbridges before the Grape Giants arrive. Pairs with the Castle Builder kit.</p>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="story-thumb">🫐🚀<span class="play">▶️</span></div>
+            <div class="story-body">
+              <div class="story-meta">Episode 3 · 7 min · Ages 4–9</div>
+              <h3>Blueberry Blast-Off</h3>
+              <p>Count down with the Blueberry Crew as they rocket through a yogurt galaxy. Pairs with the Space Snacker kit.</p>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="story-thumb">🥦🐉<span class="play">▶️</span></div>
+            <div class="story-body">
+              <div class="story-meta">Episode 4 · 9 min · Ages 3–8</div>
+              <h3>The Dragon of Broccoli Forest</h3>
+              <p>A friendly dragon guards the tastiest trees in the land — if you're brave enough to take a bite. Pairs with the Forest Explorer kit.</p>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="story-thumb">🍓🌈<span class="play">▶️</span></div>
+            <div class="story-body">
+              <div class="story-meta">Episode 5 · 8 min · Ages 3–8</div>
+              <h3>Strawberry &amp; the Rainbow Bridge</h3>
+              <p>Help Strawberry lay a rainbow of fruit across the Yogurt River. Pairs with the Rainbow Builder kit.</p>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="story-thumb">🥨✨<span class="play">▶️</span></div>
+            <div class="story-body">
+              <div class="story-meta">New this month! · 11 min · Ages 4–9</div>
+              <h3>The Pretzel Wizard's Puzzle</h3>
+              <p>Twist, dip, and snack your way through the Pretzel Wizard's three tasty riddles. Pairs with this month's Harvest Box.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="form-note mt-2">
+          🎬 Story videos are placeholders on this demo site — your real videos can be
+          hosted on Vimeo or YouTube (unlisted) and embedded here.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">🌱 The Grazing Patch</div>
+          <p class="footer-tagline">
+            Snack prep, stories, and a little breathing room for busy families —
+            right where your kids already play.
+          </p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events &amp; Fundraisers</a></li>
+            <li><a href="subscribe.html">Subscription Boxes</a></li>
+            <li><a href="members.html">Member Login</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="mailto:hello@thegrazingpatch.com">hello@thegrazingpatch.com</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> The Grazing Patch. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function showCorrectView() {
+      var loginView = document.getElementById("login-view");
+      var memberView = document.getElementById("member-view");
+      if (gpIsLoggedIn()) {
+        loginView.classList.add("hidden");
+        memberView.classList.remove("hidden");
+        document.getElementById("member-email").textContent = gpMemberEmail();
+      } else {
+        loginView.classList.remove("hidden");
+        memberView.classList.add("hidden");
+      }
+    }
+
+    document.getElementById("login-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = document.getElementById("login-email").value.trim();
+      var password = document.getElementById("login-password").value;
+      if (gpLogin(email, password)) {
+        showCorrectView();
+        window.scrollTo(0, 0);
+      } else {
+        document.getElementById("login-error").style.display = "block";
+      }
+    });
+
+    showCorrectView();
+  </script>
+</body>
+</html>

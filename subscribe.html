@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription Boxes — The Grazing Patch</title>
+  <meta name="description" content="Monthly snack-and-story subscription boxes from The Grazing Patch, with member-only snack-along story videos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">🌱</span>
+        <span class="logo-text">The Grazing Patch<small>Snack · Story · Play</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events &amp; Fundraisers</a></li>
+        <li><a href="subscribe.html" class="active">Subscription Boxes</a></li>
+        <li><a href="members.html" class="btn btn-secondary">Member Login</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Subscription boxes</span>
+      <h1>A snack and a story, every month</h1>
+      <p class="lead">
+        Each box is a snack-building adventure: fresh, wholesome ingredients plus an
+        illustrated story card — and members unlock our snack-along video library,
+        where storytellers build the snack right alongside your kids.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="center">
+        <h2>Pick your patch</h2>
+        <p class="lead">Every plan includes free member access to the Story Library. Pause or cancel anytime.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="price-card">
+          <h3>🌱 Sprout Box</h3>
+          <div class="price">$24<span>/month</span></div>
+          <p>Perfect for trying the Patch.</p>
+          <ul>
+            <li>2 snack-and-story kits per month</li>
+            <li>Illustrated story card in every kit</li>
+            <li>Access to the Story Library</li>
+            <li>Kid-safe, allergy-labeled ingredients</li>
+          </ul>
+          <a href="#waitlist" class="btn btn-outline">Join the Waitlist</a>
+        </div>
+
+        <div class="price-card featured">
+          <span class="badge">Most popular</span>
+          <h3>🥕 Harvest Box</h3>
+          <div class="price">$39<span>/month</span></div>
+          <p>Our family favorite.</p>
+          <ul>
+            <li>4 snack-and-story kits per month</li>
+            <li>Illustrated story cards + collectible characters</li>
+            <li>Access to the Story Library</li>
+            <li>New exclusive video story each month</li>
+            <li>Parent snack included (you deserve it)</li>
+          </ul>
+          <a href="#waitlist" class="btn btn-primary">Join the Waitlist</a>
+        </div>
+
+        <div class="price-card">
+          <h3>🧺 Meadow Box</h3>
+          <div class="price">$59<span>/month</span></div>
+          <p>For big families and super-grazers.</p>
+          <ul>
+            <li>8 snack-and-story kits per month</li>
+            <li>Everything in the Harvest Box</li>
+            <li>Early access to new stories</li>
+            <li>Discounted event tickets</li>
+            <li>Priority booking at Patch locations</li>
+          </ul>
+          <a href="#waitlist" class="btn btn-outline">Join the Waitlist</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container center">
+      <span class="section-label">Members only</span>
+      <h2>The Story Library</h2>
+      <p class="lead">
+        Every subscription unlocks our growing library of snack-along videos.
+        Press play, open the box, and build the story bite by bite.
+      </p>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-emoji">🎬</div>
+          <h3>Watch &amp; build</h3>
+          <p>Our storytellers assemble each snack on camera while the tale unfolds — kids follow along with their own box.</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">🆕</div>
+          <h3>New stories monthly</h3>
+          <p>A brand-new adventure lands in the library with every month's box.</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">🔁</div>
+          <h3>Replay favorites</h3>
+          <p>All past stories stay in the library, so favorite adventures are always one click away.</p>
+        </div>
+      </div>
+      <div class="mt-2">
+        <a href="members.html" class="btn btn-primary">Member Login →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="waitlist">
+    <div class="container">
+      <div class="center">
+        <h2>Join the waitlist</h2>
+        <p class="lead">Boxes launch soon! Leave your info and you'll be first in line — plus we'll send a free story card to get you started.</p>
+      </div>
+      <div class="form-card mt-2">
+        <div class="form-success" id="waitlist-success">🌱 You're on the list! Check your inbox for your free story card.</div>
+        <form id="waitlist-form">
+          <div class="form-group">
+            <label for="wl-name">Parent's name</label>
+            <input type="text" id="wl-name" name="name" required placeholder="Alex Grazer" />
+          </div>
+          <div class="form-group">
+            <label for="wl-email">Email</label>
+            <input type="email" id="wl-email" name="email" required placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="wl-box">Which box are you eyeing?</label>
+            <select id="wl-box" name="box">
+              <option>🥕 Harvest Box ($39/mo)</option>
+              <option>🌱 Sprout Box ($24/mo)</option>
+              <option>🧺 Meadow Box ($59/mo)</option>
+              <option>Not sure yet!</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Save My Spot</button>
+          <p class="form-note">No payment now — we'll email you when boxes ship.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">🌱 The Grazing Patch</div>
+          <p class="footer-tagline">
+            Snack prep, stories, and a little breathing room for busy families —
+            right where your kids already play.
+          </p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events &amp; Fundraisers</a></li>
+            <li><a href="subscribe.html">Subscription Boxes</a></li>
+            <li><a href="members.html">Member Login</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="mailto:hello@thegrazingpatch.com">hello@thegrazingpatch.com</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> The Grazing Patch. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Demo waitlist form — swap for a real form service (e.g. Formspree,
+    // Mailchimp, ConvertKit) before launch.
+    document.getElementById("waitlist-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("waitlist-success").style.display = "block";
+      this.reset();
+      this.querySelector("button").textContent = "You're In! 🎉";
+    });
+  </script>
+</body>
+</html>
